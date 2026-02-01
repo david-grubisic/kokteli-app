@@ -1,6 +1,6 @@
 # Projekt: Kokteli
 
-Aplikacija za upravljanje receptima koktela izrađena u sklopu kolegija **Informatički projekt 2** i **Algoritmi u primjeni** (FPMOZ, 2026.). Sustav koristi lokalni Node.js poslužitelj za pohranu i rad s podacima.
+Aplikacija za upravljanje koktelima izrađena u sklopu kolegija **Informatički projekt 2** i **Algoritmi u primjeni** (FPMOZ, 2026.). Sustav koristi lokalni Node.js poslužitelj za pohranu i rad s podacima.
 
 ## Što aplikacija radi?
 Aplikacija omogućuje potpuni rad s bazom koktela (CRUD):
@@ -16,7 +16,7 @@ Aplikacija omogućuje potpuni rad s bazom koktela (CRUD):
 * **Vuetify 3** (Dizajn i komponente)
 * **Node.js & Express** (Backend poslužitelj - `server.js`)
 * **Axios** (Povezivanje frontenda i backenda)
-* **SweetAlert2** (Alert)
+* **SweetAlert2** (3rd party Alert)
 
 ## Kako pokrenuti projekt?
 
